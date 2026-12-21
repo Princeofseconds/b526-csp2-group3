@@ -1,0 +1,14 @@
+# Java/Maven build output
+target/
+*.class
+
+# IntelliJ project files
+.idea/
+*.iml
+
+# macOS files
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
